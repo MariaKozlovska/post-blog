@@ -1,0 +1,27 @@
+{
+  "name": "post-blog",
+  "version": "1.0.0",
+  "description": "Простий блог-проєкт на Node.js, Express, EJS і MongoDB (ДВВС «Основи веб-розробки», Львів-2024).",
+  "main": "app.js",
+  "scripts": {
+    "dev": "nodemon app.js",
+    "start": "node app.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "blog",
+    "ejs",
+    "mongodb"
+  ],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.21.2",
+    "mongoose": "^8.7.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
